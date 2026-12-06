@@ -1,0 +1,1 @@
+"""SmartHomeScript desktop interface."""

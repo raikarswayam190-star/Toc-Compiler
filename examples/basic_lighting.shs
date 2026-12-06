@@ -1,0 +1,5 @@
+HOME Lighting {
+  DEVICE entry : LIGHT;
+  SET entry BRIGHTNESS 75;
+  TURN entry ON;
+}

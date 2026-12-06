@@ -1,0 +1,8 @@
+HOME NightMode {
+  DEVICE bedroom : LIGHT;
+  DEVICE entry_door : DOOR;
+  AT 22:00 {
+    TURN bedroom OFF;
+    LOCK entry_door;
+  }
+}

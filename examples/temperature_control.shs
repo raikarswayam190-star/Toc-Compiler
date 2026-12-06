@@ -1,0 +1,8 @@
+HOME Climate {
+  DEVICE thermostat : SENSOR;
+  DEVICE ceiling_fan : FAN;
+  WHEN thermostat.temperature > 28 {
+    SET ceiling_fan SPEED 4;
+    TURN ceiling_fan ON;
+  }
+}

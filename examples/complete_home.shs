@@ -1,0 +1,15 @@
+HOME CompleteHome {
+  DEVICE hall : LIGHT;
+  DEVICE ceiling_fan : FAN;
+  DEVICE entrance_lock : DOOR;
+  DEVICE room_sensor : SENSOR;
+  SET hall BRIGHTNESS 60;
+  IF room_sensor.temperature > 27 AND room_sensor.motion == TRUE {
+    TURN hall ON;
+    SET ceiling_fan SPEED 3;
+    TURN ceiling_fan ON;
+  } ELSE {
+    TURN hall OFF;
+  }
+  AT 23:30 { LOCK entrance_lock; }
+}

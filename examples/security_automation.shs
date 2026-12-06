@@ -1,0 +1,9 @@
+HOME Security {
+  DEVICE motion_sensor : SENSOR;
+  DEVICE porch : LIGHT;
+  DEVICE entrance_lock : DOOR;
+  WHEN motion_sensor.motion == TRUE {
+    TURN porch ON;
+    LOCK entrance_lock;
+  }
+}

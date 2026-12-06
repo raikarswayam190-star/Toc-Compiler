@@ -1,0 +1,13 @@
+"""Shared SmartHomeScript Studio color tokens."""
+BG = '#0b1018'
+SIDEBAR = '#101722'
+PANEL = '#151e2b'
+PANEL_RAISED = '#1b2736'
+ACCENT = '#45d7b0'
+ACCENT_HOVER = '#32bd9a'
+TEXT = '#edf3fb'
+MUTED = '#91a0b4'
+ERROR = '#ff7185'
+WARNING = '#f5bd67'
+SUCCESS = '#45d7b0'
+OUTLINE = '#293648'
